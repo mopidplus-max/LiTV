@@ -1,0 +1,553 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ИНФО LiTV
+https://github.com/mopidplus-max/LiTV/raw/refs/heads/main/lv_0_20260104131039.mp4
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",D-TV6
+http://dmitry-tv.ddns.net:8666/his/CH_D-TV6
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Dmitry-tv HD
+http://dmitry-tv.ddns.net:8000/his/CH_DMITRY-TVHD
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (+8)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV_8.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Первый канал (+9)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_1TV_9.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD
+http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA1HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD (+2) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD (+4) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/russia1-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD (+6) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/6/russia1-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD (+7) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/russia1-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (+8)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1_8.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD (+8) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/8/russia1-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 (+9)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA1_9.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 1 HD (+9) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/9/russia1-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_NTV-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_NTV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ HD
+http://dmitry-tv.ddns.net/hls/T2/CH_NTVHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_NTV_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_NTV_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_NTV_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТВ (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_NTV_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятый канал (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_5TV-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятый канал
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_5TV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятый канал (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_5TV_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятый канал (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_5TV_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятый канал (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_5TV_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятый канал (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_5TV_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIAK-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIAK.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К HD (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIAK_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К HD (+2) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/kultura-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIAK_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К HD (+4) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/kultura-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIAK_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIAK_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия К HD (+7) (auto)
+http://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/kultura-hd/index.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",PLANETA RTR HD720 (EURO) (auto)
+http://player.smotrim.ru/iframe/stream/live_id/d7fef212-df66-485d-9952-7eab82d7d51b.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",PLANETA RTR HD720 (USA) (auto)
+http://player.smotrim.ru/iframe/stream/live_id/cf22fa5c-e21a-433e-8317-7e8dd3150d6a.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РОССИЯ РТР HD720 (ASIA) (auto)
+http://player.smotrim.ru/iframe/stream/live_id/683d9649-a96c-4a4d-b468-91c0ee2bf363.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РОССИЯ РТР HD720 (СНГ) (auto)
+http://player.smotrim.ru/iframe/stream/live_id/3b73bf76-7245-4981-a865-38478e21df1f.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 24
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA24.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 24 HD
+http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA24HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 24 (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA24_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 24 (+3)
+http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_RUSSIA24_3.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Россия 24 (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RUSSIA24_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Карусель (+8)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_KARUSEL_8.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ОТР
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_OTR.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ОТР (+4)
+http://dmitry-tv.ddns.net/hls/T2/CH_OTR_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВЦ (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TVC-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВЦ
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TVC.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВЦ (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TVC_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВЦ (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TVC_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВЦ (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TVC_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВЦ (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TVC_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РЕН ТВ (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RENTV-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РЕН ТВ
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RENTV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РЕН ТВ (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RENTV_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РЕН ТВ (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RENTV_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РЕН ТВ (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RENTV_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РЕН ТВ (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_RENTV_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СПАС (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_SPAS-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СПАС
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_SPAS.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СПАС (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_SPAS_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СПАС (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_SPAS_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СПАС (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_SPAS_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СПАС (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_SPAS_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТС (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_STS-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТС
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_STS.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТС (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_STS_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТС (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_STS_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТС (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_STS_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТС (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_STS_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Домашний (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_DOMASHNIY-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Домашний
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_DOMASHNIY.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Домашний (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_DOMASHNIY_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Домашний (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_DOMASHNIY_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Домашний (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_DOMASHNIY_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Домашний (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_DOMASHNIY_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ3 (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TV3-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ3
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TV3.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ3 (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TV3_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ3 (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TV3_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ3 (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TV3_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ3 (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TV3_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятница! (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_FRIDAY-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятница!
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_FRIDAY.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятница! (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_FRIDAY_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятница! (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_FRIDAY_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятница! (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_FRIDAY_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Пятница! (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_FRIDAY_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_ZVEZDA-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_ZVEZDA.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда HD
+http://dmitry-tv.ddns.net/hls/T2/CH_ZVEZDAHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_ZVEZDA_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_ZVEZDA_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_ZVEZDA_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Звезда (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_ZVEZDA_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MIR-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MIR.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР HD
+http://dmitry-tv.ddns.net/hls/T2/CH_MIRHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MIR_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MIR_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MIR_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МИР (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MIR_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТНТ (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TNT-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТНТ
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TNT.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТНТ (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TNT_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТНТ (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TNT_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТНТ (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TNT_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТНТ (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_TNT_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МУЗ ТВ (-1)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MUZTV-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МУЗ ТВ
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MUZTV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МУЗ ТВ (+2)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MUZTV_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МУЗ ТВ (+4)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MUZTV_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МУЗ ТВ (+6)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MUZTV_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",МУЗ ТВ (+7)
+http://dmitry-tv.ddns.net/hls/DVB-T2/CH_MUZTV_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Че! (-1)
+http://dmitry-tv.ddns.net/hls/zabava/CH_CHE-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Че!
+http://dmitry-tv.ddns.net/hls/zabava/CH_CHE.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Че! (+2)
+http://dmitry-tv.ddns.net/hls/zabava/CH_CHE_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Че! (+4)
+http://dmitry-tv.ddns.net/hls/zabava/CH_CHE_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Че! (+6)
+http://dmitry-tv.ddns.net/hls/zabava/CH_CHE_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Че! (+7)
+http://dmitry-tv.ddns.net/hls/zabava/CH_CHE_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ю (-1)
+http://dmitry-tv.ddns.net/hls/zabava/CH_U-1.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ю
+http://dmitry-tv.ddns.net/hls/zabava/CH_U.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ю (+2)
+http://dmitry-tv.ddns.net/hls/zabava/CH_U_2.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ю (+4)
+http://dmitry-tv.ddns.net/hls/zabava/CH_U_4.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ю (+6)
+http://dmitry-tv.ddns.net/hls/zabava/CH_U_6.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ю (+7)
+http://dmitry-tv.ddns.net/hls/zabava/CH_U_7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",РТС HD720 (Абакан)
+http://dmitry-tv.ddns.net/hls/zabava/region/ABAKAN/CH_RTSHD720.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТВ-7 HD (Абакан)
+http://dmitry-tv.ddns.net/hls/zabava/region/ABAKAN/CH_TV7.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",8 канал (Красноярск)
+http://dmitry-tv.ddns.net/hls/zabava/region/ABAKAN/CH_8CHANNEL_KRSK.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Абакан 24 HD (Абакан)
+http://dmitry-tv.ddns.net/hls/zabava/region/ABAKAN/CH_ABAKAN24HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Регион 29 (Архангельск)
+http://dmitry-tv.ddns.net/hls/zabava/region/ARKH/CH_REGION29.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",СТВ 24 (Северодвинск)
+http://dmitry-tv.ddns.net/hls/zabava/region/ARKH/CH_STV24.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Астрахань 24 HD (Астрахань)
+http://dmitry-tv.ddns.net/hls/zabava/region/ASTRH/CH_ASTRAKHAN24HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Про Астрахань/Продвижение HD (Астрахань)
+http://dmitry-tv.ddns.net/hls/zabava/region/ASTRH/CH_PRO_ASTRAKHANHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Ачинское ТВ HD (Ачинск)
+http://dmitry-tv.ddns.net/hls/zabava/region/ACHINSK/CH_ACHINSKOETVHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Катунь 24 (Барнаул)
+http://dmitry-tv.ddns.net/hls/zabava/region/BUL/CH_KATUN24.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Толк (Барнаул)
+http://dmitry-tv.ddns.net/hls/zabava/region/BUL/CH_TOLK.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Мир Белогорья (Белгород)
+http://dmitry-tv.ddns.net/hls/zabava/region/BELG/CH_MIR_BLGRYA.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Мир Белогорья HD (Белгород)
+http://dmitry-tv.ddns.net/hls/region/CH_MIR_BLGRYAHD_BELG.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Белгород 24 (Белгород)
+http://dmitry-tv.ddns.net/hls/zabava/region/BELG/CH_BELGOROD24.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Бийское ТВ HD (Бийск)
+http://dmitry-tv.ddns.net/hls/zabava/region/BIYSK/CH_BIYSKTVHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",НТК (Биробиджан)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_BIR/CH_NTK.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Амурское Областное Телевидение (Благовещенск)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_BLAG/CH_AOTV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Город 24 (Благовещенск)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_BLAG/CH_GOROD24.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Тында ТВ (Тында)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_BLAG/CH_TYNDATV_TYNDA.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",БСТ-24 HD (Братск)
+http://dmitry-tv.ddns.net/hls/zabava/region/BRATSK/CH_BST24HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",360° (Братск)
+http://dmitry-tv.ddns.net/hls/zabava/region/BRATSK/CH_360_BRATSK.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Актис HD720 (Ангарск)
+http://dmitry-tv.ddns.net/hls/zabava/region/BRATSK/CH_AKTIS_AGRSK.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ТСТ HD (Черемхово)
+http://dmitry-tv.ddns.net/hls/zabava/region/BRATSK/CH_TCTHD_CHRMVO.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Брянская губерния HD (Брянск)
+http://dmitry-tv.ddns.net/hls/zabava/region/BRYANSK/CH_BRGUBERNIAHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Брянск 24 HD (Брянск)
+http://dmitry-tv.ddns.net/hls/zabava/region/BRYANSK/CH_BRYANSK24HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Новгородское областное телевидение (Великий Новгород)
+http://dmitry-tv.ddns.net/hls/zabava/region/NOVG/CH_NOVGORODTV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",ОТВ (Владивосток)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_VLD/CH_OTV.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",8 канал (Владивосток)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_VLD/CH_8KANAL.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Восток 24 (Владивосток)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_VLD/CH_VOSTOK24.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Телемикс (Уссурийск)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_VLD/CH_TELEMIKS.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",25 регион HD (Владивосток)
+http://dmitry-tv.ddns.net/hls/zabava/region/DV_VLD/CH_25REGIONHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Осетия Ирыстон HD (Владикавказ)
+http://dmitry-tv.ddns.net/hls/zabava/region/VKAZ/CH_IRISTONHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Губерния 33 HD (Владимир)
+http://dmitry-tv.ddns.net/hls/zabava/region/VLAD/CH_GUBERNIA33HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Вариант V (Владимир)
+http://dmitry-tv.ddns.net/hls/zabava/region/VLAD/CH_VARIANT_V.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",6 канал HD (Владимир)
+http://dmitry-tv.ddns.net/hls/zabava/region/VLAD/CH_6KANALHD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Волгоград 1 HD (Волгоград)
+http://dmitry-tv.ddns.net/hls/zabava/region/VGRAD/CH_VOLGOGRAD1HD.m3u8
+
+#EXTINF:-1 group-title="WINK 🇷🇺, геоблок | LiTV",Волгоград 24 (Волгоград)
+http://dmitry-tv.ddns.net/hls/smotrim/region/CH_VOLGOGRAD24_VGRAD.m3u8
